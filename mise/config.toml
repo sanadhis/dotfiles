@@ -16,7 +16,7 @@ uv = "0.13.16"
 node = "24.24.0"
 yarn = "4.19.0"
 
-terraform = "1.17.2"
+terraform = "1.17.3"
 opentofu = "1.13.11"
 conftest = "0.68.2"
 trivy = "0.77.0"
