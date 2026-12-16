@@ -36,7 +36,3 @@ jq = "1.8.1"
 github-cli = "2.93.0"
 
 aws-cli = "2.35.2"
-amazon-ecr-credential-helper = "0.12.0"
-
-claude = "2.1.336"
-rtk = "1.3.0"
