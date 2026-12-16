@@ -1,0 +1,15 @@
+apiVersion: kubectl.config.k8s.io/v1beta1
+kind: Preference
+aliases:
+- name: geto
+  command: get
+  options:
+   - name: output
+     default: yaml
+- name: pf
+  command: port-forward
+defaults:
+- command: logs
+  options:
+    - name: follow
+      default: "true"

@@ -85,6 +85,31 @@ for specific environments. Install Anaconda separately from [anaconda.com](https
 ln -f -P ./zsh/zshrc $HOME/.zshrc
 ```
 
+## 6. Link the kuberc
+
+```shell
+ln -f -P ./kuberc/kuberc $HOME/.kube/kuberc
+```
+
+## 7. Link the CLAUDE.md
+
+```shell
+ln -f -P ./CLAUDE.md $HOME/.claude/CLAUDE.md
+```
+
 # Additional iTerm settings:
 https://medium.com/@ThisIsUpen/how-to-jump-between-words-in-iterm2-3c22eb5a25ef
 https://stackoverflow.com/questions/32757635/how-to-preserve-iterm-folder-location-between-sessions
+
+### 8. Kubectx and kubens completion
+curl -L \
+
+  https://raw.githubusercontent.com/ahmetb/kubectx/master/completion/_kubectx.zsh \
+
+  -o ~/.zsh/completions/_kubectx
+
+curl -L \
+
+  https://raw.githubusercontent.com/ahmetb/kubectx/master/completion/_kubens.zsh \
+
+  -o ~/.zsh/completions/_kubens

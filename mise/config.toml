@@ -7,26 +7,36 @@ java = "21"
 maven = "3.9.16"
 gradle = "9.5.1"
 
-go = "1.26"
+go = "1.27.5"
+golangci-lint = "2.15.0"
 
-python = "3.14.5"
-uv = "0.11.18"
+python = "3.14.6"
+uv = "0.11.20"
 
 node = "24.16.0"
 yarn = "4.16.0"
 
-terraform = "1.15.5"
+terraform = "1.17.2"
 opentofu = "1.12.1"
+conftest = "0.68.2"
+trivy = "0.77.0"
+tflint = "0.63.1"
 
 kubectl = "1.36.1"
 kubectx = "0.11.0"
 kubens = "0.11.0"
-docker-cli = "29.5.2"
+stern = "1.34.0"
+docker-cli = "29.5.3"
 docker-compose = "5.1.4"
+tilt = "0.37.5"
 
 coreutils = "0.9.0"
 yq = "4.53.3"
 jq = "1.8.1"
 github-cli = "2.93.0"
 
-aws-cli = "2.34.58"
+aws-cli = "2.35.2"
+amazon-ecr-credential-helper = "0.12.0"
+
+claude = "2.1.336"
+rtk = "1.3.0"
