@@ -30,7 +30,7 @@ docker-cli = "29.10.2"
 docker-compose = "5.1.4"
 tilt = "0.37.5"
 
-coreutils = "0.9.0"
+coreutils = "0.13.0"
 yq = "4.53.3"
 jq = "1.8.2"
 github-cli = "2.107.0"
