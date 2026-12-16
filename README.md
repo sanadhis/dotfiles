@@ -82,19 +82,19 @@ for specific environments. Install Anaconda separately from [anaconda.com](https
 ## 5. Link the zshrc
 
 ```shell
-ln -f -P ./zsh/zshrc $HOME/.zshrc
+ln -sf $(pwd)/zsh/zshrc $HOME/.zshrc
 ```
 
 ## 6. Link the kuberc
 
 ```shell
-ln -f -P ./kuberc/kuberc $HOME/.kube/kuberc
+ln -sf $(pwd)/kuberc/kuberc $HOME/.kube/kuberc
 ```
 
 ## 7. Link the AGENTS.md
 
 ```shell
-ln -f -P ./AGENTS.md $HOME/${CLANKER_PATH}
+ln -sf $(pwd)/AGENTS.md $HOME/${CLANKER_PATH}
 ```
 
 # Additional iTerm settings:
