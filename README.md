@@ -91,10 +91,10 @@ ln -f -P ./zsh/zshrc $HOME/.zshrc
 ln -f -P ./kuberc/kuberc $HOME/.kube/kuberc
 ```
 
-## 7. Link the CLAUDE.md
+## 7. Link the AGENTS.md
 
 ```shell
-ln -f -P ./CLAUDE.md $HOME/.claude/CLAUDE.md
+ln -f -P ./AGENTS.md $HOME/${CLANKER_PATH}
 ```
 
 # Additional iTerm settings:
