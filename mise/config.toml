@@ -17,7 +17,7 @@ node = "24.24.0"
 yarn = "4.19.0"
 
 terraform = "1.17.3"
-opentofu = "1.13.11"
+opentofu = "1.13.12"
 conftest = "0.71.1"
 trivy = "0.77.0"
 tflint = "0.63.1"
