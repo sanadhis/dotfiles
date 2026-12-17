@@ -27,7 +27,7 @@ kubectx = "0.11.0"
 kubens = "0.11.0"
 stern = "1.34.0"
 docker-cli = "29.10.2"
-docker-compose = "5.1.4"
+docker-compose = "5.8.1"
 tilt = "0.37.5"
 
 coreutils = "0.13.0"
